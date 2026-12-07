@@ -2,7 +2,7 @@
 
 Defensive tools, templates, and documentation for read-only chain risk verification.
 
-This repository collects the safer public side of CZB Security Lab's tool surface: BTC/LTC address query helpers, risk-review templates, assessment-center records, and wallet exposure audit guidance.
+This repository collects the safer public side of CZB's tool surface: BTC/LTC address query helpers, risk-review templates, assessment-center records, and wallet exposure audit guidance.
 
 ## What This Repository Covers
 
@@ -19,7 +19,7 @@ This repository does not collect, request, store, or process seed phrases, priva
 ## Canonical Links
 
 - Website: https://czb.com
-- Security Lab: https://czb.com/security-lab.html
+- Security research: https://czb.com/security-lab.html
 - Chain Forensics: https://czb.com/blockchain-forensics.html
 - Incident Response: https://czb.com/crypto-incident-response.html
 - Risk Verification: https://czb.com

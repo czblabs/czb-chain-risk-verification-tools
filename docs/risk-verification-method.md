@@ -1,6 +1,6 @@
 # Risk Verification Method
 
-CZB Security Lab treats risk verification as an evidence labeling process, not a certainty engine.
+CZB treats risk verification as an evidence labeling process, not a certainty engine.
 
 ## Confidence Levels
 
